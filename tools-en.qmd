@@ -20,6 +20,30 @@ Research findings rarely reach the people who could use them. I build interactiv
 
 Each tool is a single web page that opens in any browser, with its code and data available on GitHub.
 
+::: {.tool-card #aula-datos-sociales}
+```{=html}
+<a class="tool-preview" href="https://gonzalotr11.github.io/aula-datos-sociales/" aria-label="Open aula_datos_sociales"><img src="images/tools/aula-preview.jpg" alt="The aula_datos_sociales home page: the title, the line «An open classroom for learning statistics through the questions of the social sciences», a selector of example areas and the study program." loading="lazy" width="1400" height="787"></a>
+```
+
+::: {.tool-tag}
+Statistics for the social sciences · Teaching · ES / EN
+:::
+
+### aula_datos_sociales
+
+An open classroom for learning statistics through the questions of the social sciences. Each technique starts from a research question, is explained in plain language, and is explored with charts you can manipulate.
+
+- **Program:** 18 modules in 5 levels, from distributions to multilevel logit models. Examples adapt to ten areas, such as education, work and income, or health.
+- **Glossary:** 64 concepts, with definitions and examples from the chosen area.
+- **Hypothesis generator:** write H₀ and H₁ from the variables of an area and test them with data.
+- **Output reader:** learn to read R and Stata output by hovering over each number.
+
+The data are simulated to illustrate each technique; they do not describe real populations.
+
+[Open the classroom](https://gonzalotr11.github.io/aula-datos-sociales/){.btn .btn-primary}
+[Code on GitHub](https://github.com/gonzalotr11/aula-datos-sociales){.btn .btn-outline-primary}
+:::
+
 ::: {.tool-card #economic-security-lab}
 ```{=html}
 <a class="tool-preview" href="https://gonzalotr11.github.io/economic-security-lab/" aria-label="Open the Economic Security Lab"><img src="images/tools/esl-preview.jpg" alt="The lab's step-by-step view: a house at the center, connected to its job, the state, family, the bank, a retail store and household bills, in the month a layoff hits." loading="lazy" width="1400" height="787"></a>

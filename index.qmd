@@ -34,13 +34,13 @@ Pontificia Universidad Católica de Chile
 ::: {.profile-right}
 ## Desigualdad, economía de los hogares y bienestar
 
-Soy psicólogo social y candidato a doctor en Sociología. Investigo la desigualdad socioeconómica, la economía de los hogares y el bienestar: cómo el ingreso, la riqueza, la deuda y la inseguridad económica moldean lo que viven las personas, las decisiones que toman y las oportunidades que tienen.
+Soy psicólogo social y candidato a doctor en Sociología en la Pontificia Universidad Católica de Chile. Estudio cómo el ingreso, la riqueza y la deuda afectan a los hogares: qué riesgos enfrentan, qué decisiones toman y cómo eso se relaciona con su bienestar.
 
-Trabajo con métodos cuantitativos y ciencias sociales computacionales para encontrar nuevas formas de representar la realidad social. Eso significa vincular encuestas con registros administrativos, convertir textos en datos estructurados y construir modelos que hagan visibles los mecanismos sociales, en lugar de dejarlos ocultos detrás de los promedios.
+Trabajo con métodos cuantitativos y ciencias sociales computacionales, combinando encuestas con registros administrativos y usando texto como fuente de datos.
 
-Mi trabajo tiene también un propósito educativo. Desarrollo herramientas web interactivas que permiten a audiencias amplias y a quienes toman decisiones públicas explorar problemas sociales y su funcionamiento, con información de calidad, basada en evidencia y fácil de usar.
+También desarrollo herramientas web interactivas y material docente para explicar estos temas a estudiantes, al público general y a quienes diseñan políticas. El código de todas está disponible en GitHub.
 
-Antes del doctorado trabajé durante una década en sociedad civil, educación, investigación aplicada para políticas públicas y escritura pública. Esa experiencia explica mi interés por una investigación rigurosa y, a la vez, útil fuera de la universidad.
+Antes del doctorado trabajé diez años en sociedad civil, educación, investigación aplicada a políticas públicas y escritura para público general.
 
 ### Áreas principales
 
@@ -51,7 +51,7 @@ Antes del doctorado trabajé durante una década en sociedad civil, educación, 
 - Herramientas interactivas para comprender problemas sociales con evidencia
 
 ::: {.home-tools}
-**Explora mis herramientas:** [Laboratorio de Seguridad Económica](tools.qmd#economic-security-lab) · [Infancias en trayectoria](tools.qmd#infancias-en-trayectoria) · [Mea Culpa, como datos](tools.qmd#mea-culpa-como-datos) · [Ver todas →](tools.qmd)
+**Explora mis herramientas:** [aula_datos_sociales](tools.qmd#aula-datos-sociales) · [Laboratorio de Seguridad Económica](tools.qmd#economic-security-lab) · [Infancias en trayectoria](tools.qmd#infancias-en-trayectoria) · [Mea Culpa, como datos](tools.qmd#mea-culpa-como-datos) · [Ver todas →](tools.qmd)
 :::
 :::
 

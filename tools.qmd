@@ -22,6 +22,30 @@ Los resultados de investigación rara vez llegan a quienes podrían usarlos. Des
 
 Cada herramienta es una página web que se abre en cualquier navegador, con su código y sus datos disponibles en GitHub.
 
+::: {.tool-card #aula-datos-sociales}
+```{=html}
+<a class="tool-preview" href="https://gonzalotr11.github.io/aula-datos-sociales/" aria-label="Abrir aula_datos_sociales"><img src="images/tools/aula-preview.jpg" alt="Portada de aula_datos_sociales: el título, la frase «Un aula abierta para aprender estadística desde las preguntas de las ciencias sociales», un selector de áreas para los ejemplos y el programa de estudio." loading="lazy" width="1400" height="787"></a>
+```
+
+::: {.tool-tag}
+Estadística para ciencias sociales · Docencia · ES / EN
+:::
+
+### aula_datos_sociales
+
+Un aula abierta para aprender estadística desde las preguntas de las ciencias sociales. Cada técnica parte de una pregunta de investigación, se explica en lenguaje simple y se explora con gráficos que se pueden manipular.
+
+- **Programa:** 18 módulos en 5 niveles, desde distribuciones hasta modelos logit multinivel. Los ejemplos se adaptan a diez áreas, como educación, trabajo e ingresos o salud.
+- **Glosario:** 64 conceptos, con definiciones y ejemplos del área elegida.
+- **Generador de hipótesis:** formula H₀ y H₁ a partir de las variables del área y las contrasta con datos.
+- **Lector de outputs:** enseña a leer salidas de R y Stata pasando el mouse sobre cada número.
+
+Los datos son simulados y sirven para ilustrar cada técnica; no describen poblaciones reales.
+
+[Abrir el aula](https://gonzalotr11.github.io/aula-datos-sociales/){.btn .btn-primary}
+[Código en GitHub](https://github.com/gonzalotr11/aula-datos-sociales){.btn .btn-outline-primary}
+:::
+
 ::: {.tool-card #economic-security-lab}
 ```{=html}
 <a class="tool-preview" href="https://gonzalotr11.github.io/economic-security-lab/" aria-label="Abrir el Laboratorio de Seguridad Económica"><img src="images/tools/esl-preview.jpg" alt="Vista «Paso a paso» del laboratorio: una casa al centro, conectada con su trabajo, el Estado, la familia, el banco, una casa comercial y las cuentas del hogar, durante el mes en que llega un despido." loading="lazy" width="1400" height="787"></a>

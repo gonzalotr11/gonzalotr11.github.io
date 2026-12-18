@@ -32,13 +32,13 @@ Pontificia Universidad Católica de Chile
 ::: {.profile-right}
 ## Inequality, Household Economies, and Well-being
 
-I am a social psychologist and PhD candidate in Sociology. I study socioeconomic inequality, the economic lives of households, and well-being: how income, wealth, debt, and economic insecurity shape what people experience, the decisions they make, and the opportunities open to them.
+I am a social psychologist and PhD candidate in Sociology at the Pontificia Universidad Católica de Chile. I study how income, wealth, and debt affect households: the risks they face, the decisions they make, and how this relates to their well-being.
 
-I work with quantitative methods and computational social science to find new ways of representing social reality. That means linking surveys with administrative records, turning texts into structured data, and building models that make social mechanisms visible instead of leaving them buried in averages.
+I work with quantitative methods and computational social science, combining surveys with administrative records and using text as a source of data.
 
-My work also has an educational purpose. I build interactive web tools that let broad audiences and public decision-makers explore social problems and how they work, with quality, evidence-based information they can actually use.
+I also build interactive web tools and teaching materials that explain these topics to students, the general public, and policymakers. The code for all of them is available on GitHub.
 
-Before my doctoral work, I spent a decade in civil society, education, applied policy research, and public writing. That experience is why I care about research that is rigorous and also useful outside the university.
+Before my doctoral studies, I spent ten years working in civil society, education, applied policy research, and writing for general audiences.
 
 ### Core areas
 
@@ -49,7 +49,7 @@ Before my doctoral work, I spent a decade in civil society, education, applied p
 - Interactive tools for evidence-based public understanding
 
 ::: {.home-tools}
-**Explore my tools:** [Economic Security Lab](tools-en.qmd#economic-security-lab) · [Infancias en trayectoria](tools-en.qmd#infancias-en-trayectoria) · [Mea Culpa, as data](tools-en.qmd#mea-culpa-as-data) · [All tools →](tools-en.qmd)
+**Explore my tools:** [aula_datos_sociales](tools-en.qmd#aula-datos-sociales) · [Economic Security Lab](tools-en.qmd#economic-security-lab) · [Infancias en trayectoria](tools-en.qmd#infancias-en-trayectoria) · [Mea Culpa, as data](tools-en.qmd#mea-culpa-as-data) · [All tools →](tools-en.qmd)
 :::
 :::
 
