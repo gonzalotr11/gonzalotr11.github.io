@@ -34,13 +34,13 @@ Pontificia Universidad Católica de Chile
 ::: {.profile-right}
 ## Desigualdad, economía de los hogares y bienestar
 
-Soy psicólogo social y candidato a doctor en Sociología en la Pontificia Universidad Católica de Chile. Estudio cómo el ingreso, la riqueza y la deuda afectan a los hogares: qué riesgos enfrentan, qué decisiones toman y cómo eso se relaciona con su bienestar.
+Soy psicólogo social y candidato a doctor en Sociología en la Pontificia Universidad Católica de Chile. Mi interés es estudiar el problema de la desigualdad socioeconómica con una mirada interdisciplinar, utilizando para ello herramientas conceptuales y metodológicas de la sociología, la psicología y la economía.
 
 Trabajo con métodos cuantitativos y ciencias sociales computacionales, combinando encuestas con registros administrativos y usando texto como fuente de datos.
 
-También desarrollo herramientas web interactivas y material docente para explicar estos temas a estudiantes, al público general y a quienes diseñan políticas. El código de todas está disponible en GitHub.
+También desarrollo herramientas web interactivas y material docente pensando en facilitar los procesos de enseñanza-aprendizaje. De esta manera, difundo contenidos de ciencias sociales para explicar distintos temas a estudiantes, al público general y a quienes diseñan políticas.
 
-Antes del doctorado trabajé diez años en sociedad civil, educación, investigación aplicada a políticas públicas y escritura para público general.
+Antes del doctorado trabajé diez años en sociedad civil, educación, investigación aplicada a políticas públicas y escritura para público general. Hoy busco desempeñarme en docencia e investigación, siempre con un fuerte sentido público.
 
 ### Áreas principales
 
