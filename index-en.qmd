@@ -32,13 +32,13 @@ Pontificia Universidad Católica de Chile
 ::: {.profile-right}
 ## Inequality, Household Economies, and Well-being
 
-I am a social psychologist and PhD candidate in Sociology at the Pontificia Universidad Católica de Chile. I study how income, wealth, and debt affect households: the risks they face, the decisions they make, and how this relates to their well-being.
+I am a social psychologist and PhD candidate in Sociology at the Pontificia Universidad Católica de Chile. I am interested in studying socioeconomic inequality from an interdisciplinary perspective, drawing on conceptual and methodological tools from sociology, psychology, and economics.
 
 I work with quantitative methods and computational social science, combining surveys with administrative records and using text as a source of data.
 
-I also build interactive web tools and teaching materials that explain these topics to students, the general public, and policymakers. The code for all of them is available on GitHub.
+I also build interactive web tools and teaching materials designed to support teaching and learning. In this way, I share social science content to explain a range of topics to students, the general public, and policymakers.
 
-Before my doctoral studies, I spent ten years working in civil society, education, applied policy research, and writing for general audiences.
+Before my doctoral studies, I spent ten years working in civil society, education, applied policy research, and writing for general audiences. I am now seeking to work in teaching and research, always with a strong sense of public purpose.
 
 ### Core areas
 
